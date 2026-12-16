@@ -42,7 +42,7 @@ Public listing pages on DealBaron, G2G, Accsmarket and Z2U were counted on the d
 - A listing that disappears may have sold, been withdrawn or been taken down.
 - Audience size, income and monetization are the sellers' own statements. They were not checked.
 - The TikTok marketplaces counted differ by date, so compare the same marketplace across dates, not the totals. On November 19 one Z2U seller posted 972 listings, which is noted in the file.
-- **Our interest:** MonetizedNow sells monetized YouTube channels and TikTok accounts. None of the prices here are ours.
+- **Our interest:** MonetizedNow sells monetized YouTube channels and TikTok accounts. The data covers other marketplaces, not our own store.
 
 ## License and citation
 

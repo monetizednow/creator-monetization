@@ -1,0 +1,18 @@
+[
+ {"fn":"youtubeEligibility","in":{"subscribers":800,"watchHours":3500,"date":"2026-12-16"},"out":{"date":"2026-12-16","fanFunding":{"canApply":true,"target":{"subscribers":500,"watchHours":3000,"shortsViews":3000000},"missing":{"subscribers":0,"watchHours":0,"shortsViews":3000000}},"adRevenue":{"canApply":false,"target":{"subscribers":1000,"watchHours":4000,"shortsViews":10000000},"missing":{"subscribers":200,"watchHours":500,"shortsViews":10000000}}}},
+ {"fn":"youtubeEligibility","in":{"subscribers":1000,"watchHours":4000,"date":"2027-01-31"},"pick":["adRevenue","canApply"],"out":true},
+ {"fn":"youtubeEligibility","in":{"subscribers":1000,"watchHours":4000,"date":"2027-02-01"},"pick":["adRevenue","canApply"],"out":false},
+ {"fn":"youtubeEligibility","in":{"subscribers":1000,"shortsViews":10000000,"date":"2026-12-16"},"pick":["adRevenue","canApply"],"out":true},
+ {"fn":"tiktokEligibility","in":{"followers":10000,"views30Days":100000,"country":"gb"},"pick":["canApply"],"out":true},
+ {"fn":"tiktokEligibility","in":{"followers":10000,"views30Days":100000,"country":"CA"},"pick":["canApply"],"out":false},
+ {"fn":"tiktokEligibility","in":{"followers":9000,"views30Days":20000},"pick":["missing"],"out":{"followers":1000,"views30Days":80000}},
+ {"fn":"youtubeEarnings","in":{"views":250000},"out":{"low":375,"high":1000,"currency":"USD"}},
+ {"fn":"youtubeEarnings","in":{"views":1000000,"format":"shorts"},"out":{"low":30,"high":100,"currency":"USD"}},
+ {"fn":"youtubeEarnings","in":{"views":100000,"niche":"finance","topMarketAudience":false},"out":{"low":210,"high":350,"currency":"USD"}},
+ {"fn":"tiktokEarnings","in":{"views":500000},"out":{"qualifiedViews":250000,"low":100,"high":250,"currency":"USD"}},
+ {"fn":"engagementRate","in":{"followers":10000,"views":2500,"likes":180,"comments":12,"shares":8,"saves":6},"out":{"interactions":206,"byViews":8.24,"byFollowers":2.06,"benchmarkByViews":3.9}},
+ {"fn":"engagementRate","in":{"likes":5},"out":{"interactions":5,"byViews":null,"byFollowers":null,"benchmarkByViews":4.4}},
+ {"fn":"watchHoursForecast","in":{"currentHours":400,"viewsPerVideo":1000,"minutesPerView":4,"videosPerWeek":3,"date":"2026-12-16"},"out":{"weeklyHours":200,"weeks":18,"reachedOn":"2027-04-21"}},
+ {"fn":"watchHoursForecast","in":{"currentHours":100,"viewsPerVideo":100,"minutesPerView":2,"videosPerWeek":1,"date":"2026-12-16"},"out":{"weeklyHours":3.33,"weeks":null,"reachedOn":null}},
+ {"fn":"watchHoursForecast","in":{"currentHours":4000,"date":"2026-12-16"},"out":{"weeklyHours":0,"weeks":0,"reachedOn":"2026-12-16"}}
+]

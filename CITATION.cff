@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this data or software, please cite it as below.
+title: YouTube and TikTok account market prices and monetization calculators
+type: dataset
+authors:
+  - name: MonetizedNow
+    website: https://monetizednow.com
+version: 1.0.0
+date-released: 2026-12-16
+license: [MIT, CC-BY-4.0]
+repository-code: https://github.com/monetizednow/creator-monetization
+url: https://monetizednow.readthedocs.io
+keywords: [youtube, tiktok, monetization, creator economy, youtube partner program, creator rewards]

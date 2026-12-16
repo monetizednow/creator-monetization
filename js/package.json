@@ -1,0 +1,18 @@
+{
+  "name": "monetizednow",
+  "version": "1.0.0",
+  "description": "YouTube and TikTok monetization calculators: check Partner Program and Creator Rewards eligibility, estimate earnings, engagement rate and watch hours. Zero dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "bin": { "monetizednow": "src/cli.js" },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18.3" },
+  "keywords": ["youtube", "tiktok", "monetization", "youtube-partner-program", "creator-rewards", "youtube-monetization", "tiktok-monetization", "rpm", "earnings-calculator", "engagement-rate", "watch-hours", "creator-economy"],
+  "homepage": "https://monetizednow.readthedocs.io",
+  "repository": { "type": "git", "url": "git+https://github.com/monetizednow/creator-monetization.git", "directory": "js" },
+  "bugs": "https://github.com/monetizednow/creator-monetization/issues",
+  "author": "MonetizedNow <support@monetizednow.com> (https://monetizednow.com)",
+  "license": "MIT"
+}

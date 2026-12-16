@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "monetizednow"
+dynamic = ["version"]
+description = "YouTube and TikTok monetization calculators: check Partner Program and Creator Rewards eligibility, estimate earnings, engagement rate and watch hours."
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+authors = [{ name = "MonetizedNow", email = "support@monetizednow.com" }]
+keywords = ["youtube", "tiktok", "monetization", "youtube partner program", "creator rewards", "rpm", "earnings calculator", "engagement rate", "watch hours", "creator economy"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: End Users/Desktop",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Video",
+  "Topic :: Office/Business",
+]
+
+[project.urls]
+Homepage = "https://monetizednow.com"
+Documentation = "https://monetizednow.readthedocs.io"
+Repository = "https://github.com/monetizednow/creator-monetization"
+Issues = "https://github.com/monetizednow/creator-monetization/issues"
+
+[project.scripts]
+monetizednow = "monetizednow.__main__:main"
+
+[tool.hatch.version]
+path = "src/monetizednow/__init__.py"

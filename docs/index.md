@@ -4,7 +4,7 @@ Free calculators and open data on how YouTube channels and TikTok accounts make 
 
 - [JavaScript package](javascript.md): `npm install monetizednow`
 - [Python package](python.md): `pip install monetizednow`
-- [Market price dataset](dataset.md): what YouTube channels and TikTok accounts sell for
+- [Market price dataset](dataset.md): what YouTube channels and TikTok accounts cost
 
 ## Common questions
 

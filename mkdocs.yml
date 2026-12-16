@@ -1,6 +1,6 @@
 site_name: MonetizedNow creator tools
 site_url: https://monetizednow.readthedocs.io/en/latest/
-site_description: Free YouTube and TikTok monetization calculators for JavaScript and Python, plus open data on what channels and accounts sell for.
+site_description: Free YouTube and TikTok monetization calculators for JavaScript and Python, plus open data on what channels and accounts cost.
 repo_url: https://github.com/monetizednow/creator-monetization
 theme:
   name: material

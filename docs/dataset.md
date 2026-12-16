@@ -50,4 +50,4 @@ Public listing pages on DealBaron, G2G, Accsmarket and Z2U were counted on the d
 
 Free to use with credit under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-> MonetizedNow (2026). *YouTube and TikTok account market prices, October to December 2026*. https://monetizednow.com
+> MonetizedNow (2026). *YouTube and TikTok account market prices, October to December 2026* (version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25302733

@@ -11,6 +11,14 @@ What sellers ask for YouTube channels and TikTok accounts on public marketplaces
 - **TikTok accounts:** accounts with 10,000 to 49,999 followers had a median asking price of **$80** on DealBaron on November 12, 2026 (283 listings).
 - **Few TikTok listings claim to be monetized:** 30 of 724 listings (4.1%) on G2G and Accsmarket on December 10, 2026.
 
+## Charts
+
+![Median YouTube channel asking price by subscriber count](images/youtube-price-by-size.png)
+
+![Median YouTube channel asking price, monetized and not monetized](images/youtube-price-by-monetization.png)
+
+![Median TikTok account asking price by follower count](images/tiktok-price-by-size.png)
+
 ## Files
 
 Download them from [GitHub](https://github.com/monetizednow/creator-monetization/tree/main/data).

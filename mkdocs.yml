@@ -1,11 +1,21 @@
 site_name: MonetizedNow creator tools
-site_url: https://monetizednow.readthedocs.io/en/latest/
+site_url: !ENV [READTHEDOCS_CANONICAL_URL, SITE_URL, "https://monetizednow.github.io/creator-monetization/"]
 site_description: Free YouTube and TikTok monetization calculators for JavaScript and Python, plus open data on what channels and accounts cost.
 repo_url: https://github.com/monetizednow/creator-monetization
 theme:
   name: material
+  logo: images/logo.png
+  favicon: images/logo.png
+  palette: { primary: white, accent: red }
   features: [content.code.copy, navigation.sections]
 markdown_extensions: [tables, admonition, toc]
+extra:
+  homepage: https://monetizednow.com
+  social:
+    - { icon: fontawesome/solid/globe, link: https://monetizednow.com, name: MonetizedNow }
+    - { icon: fontawesome/brands/github, link: https://github.com/monetizednow }
+    - { icon: fontawesome/brands/youtube, link: https://www.youtube.com/@MonetizedNow }
+    - { icon: fontawesome/brands/instagram, link: https://www.instagram.com/monetizednow/ }
 nav:
   - Home: index.md
   - JavaScript: javascript.md

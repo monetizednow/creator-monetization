@@ -1,3 +1,5 @@
+<a href="https://monetizednow.com"><img src="docs/images/logo.png" alt="MonetizedNow" width="96"></a>
+
 # Creator monetization tools and data
 
 Free YouTube and TikTok monetization calculators for JavaScript and Python, plus an open dataset of what YouTube channels and TikTok accounts cost. Made by [MonetizedNow](https://monetizednow.com).

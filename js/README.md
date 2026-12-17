@@ -1,4 +1,8 @@
+<a href="https://monetizednow.com"><img src="https://monetizednow.github.io/creator-monetization/images/logo.png" alt="MonetizedNow" width="96"></a>
+
 # monetizednow
+
+**[Website](https://monetizednow.com)** · **[Documentation](https://monetizednow.github.io/creator-monetization/)** · **[Dataset](https://doi.org/10.5281/zenodo.25302733)** · **[Free web tools](https://monetizednow.com/youtube-monetization-checker)**
 
 YouTube and TikTok monetization calculators for JavaScript. Check if a channel can join the YouTube Partner Program or TikTok Creator Rewards, and estimate earnings, engagement rate and watch hours. No dependencies and no network calls.
 
@@ -51,7 +55,7 @@ tiktokEligibility({ followers: 10000, views30Days: 100000, country: 'GB' }).canA
 
 ## More
 
-- [Documentation](https://monetizednow.readthedocs.io)
+- [Documentation](https://monetizednow.github.io/creator-monetization)
 - [Source code and market price dataset](https://github.com/monetizednow/creator-monetization)
 - [Free web versions of these tools](https://monetizednow.com/youtube-monetization-checker)
 

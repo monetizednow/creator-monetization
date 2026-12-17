@@ -5,10 +5,10 @@ type: dataset
 authors:
   - name: MonetizedNow
     website: https://monetizednow.com
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-16
 license: [MIT, CC-BY-4.0]
 doi: 10.5281/zenodo.25302733
 repository-code: https://github.com/monetizednow/creator-monetization
-url: https://monetizednow.readthedocs.io
+url: https://monetizednow.github.io/creator-monetization
 keywords: [youtube, tiktok, monetization, creator economy, youtube partner program, creator rewards]

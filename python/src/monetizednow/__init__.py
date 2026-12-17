@@ -8,7 +8,7 @@ import math
 from datetime import date as _date, timedelta
 from typing import Optional, Union
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 __all__ = [
     "youtube_eligibility", "tiktok_eligibility", "youtube_earnings",
     "tiktok_earnings", "engagement_rate", "watch_hours_forecast",

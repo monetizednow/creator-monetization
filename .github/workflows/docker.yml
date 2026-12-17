@@ -19,4 +19,4 @@ jobs:
           context: .
           platforms: linux/amd64,linux/arm64
           push: true
-          tags: monetizednow/creator-monetization:latest,monetizednow/creator-monetization:1.0.0
+          tags: monetizednow/creator-monetization:latest,monetizednow/creator-monetization:1.0.1

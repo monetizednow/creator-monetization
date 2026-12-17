@@ -22,7 +22,7 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://monetizednow.com"
-Documentation = "https://monetizednow.readthedocs.io"
+Documentation = "https://monetizednow.github.io/creator-monetization"
 Repository = "https://github.com/monetizednow/creator-monetization"
 Issues = "https://github.com/monetizednow/creator-monetization/issues"
 

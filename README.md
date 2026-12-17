@@ -9,7 +9,7 @@ Free YouTube and TikTok monetization calculators for JavaScript and Python, plus
 | JavaScript package | [`js/`](js) · `npm install monetizednow` |
 | Python package | [`python/`](python) · `pip install monetizednow` |
 | Market price dataset | [`data/`](data) |
-| Documentation | [monetizednow.readthedocs.io](https://monetizednow.readthedocs.io) |
+| Documentation | [monetizednow.github.io/creator-monetization](https://monetizednow.github.io/creator-monetization/) |
 
 ## Try it
 

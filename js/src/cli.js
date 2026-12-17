@@ -18,7 +18,7 @@ Usage: monetizednow <command> [options]
 ${Object.entries(COMMANDS).map(([name, [, o]]) => `  ${name.padEnd(17)} ${Object.entries(o).map(([k, v]) => `--${k}${v.type === 'boolean' ? '' : ' <value>'}`).join(' ')}`).join('\n')}
 
 Example: monetizednow youtube-check --subscribers 800 --watch-hours 3500
-Docs: https://monetizednow.readthedocs.io`;
+Docs: https://monetizednow.github.io/creator-monetization`;
 
 const [command, ...rest] = process.argv.slice(2);
 if (!command || command === 'help' || command === '--help' || command === '-h') {
